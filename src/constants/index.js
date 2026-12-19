@@ -31,6 +31,8 @@ import {
   microverse,
   esgi,
   iutblagnac,
+  esilv,
+  sg,
 } from '../assets';
 
 export const navLinks = [
@@ -108,11 +110,18 @@ const technologies = [
 
 const experiences = [
   {
+    title: 'Ingénieur DevOps en alternance',
+    company_name: 'Societe Generale CIB',
+    icon: sg,
+    iconBg: '#333333',
+    date: 'Sept 2026 - Actuel',
+  },
+  {
     title: 'Développeur web',
     company_name: 'Sante formapro',
     icon: microverse,
     iconBg: '#333333',
-    date: 'Oct 2024 - Actuel',
+    date: 'Oct 2024 - Août 2026',
   },
   {
     title: 'Technicien-vendeur',
@@ -124,6 +133,13 @@ const experiences = [
 ];
 
 const education = [
+  {
+    title: "École d'ingénieurs",
+    company_name: 'ESILV Paris',
+    icon: esilv,
+    iconBg: '#333333',
+    date: '2026 - Actuel',
+  },
   {
     title: 'BUT3 Informatique',
     company_name: 'Toulouse IUT de Blagnac',

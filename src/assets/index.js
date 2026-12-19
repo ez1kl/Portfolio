@@ -40,6 +40,8 @@ import coverhunt from './company/coverhunt.png';
 import microverse from './company/microverse.png';
 import esgi from './company/ESGI.jpg';
 import iutblagnac from './company/iut-blagnac.png';
+import esilv from './company/esilv.svg';
+import sg from './company/sg.svg';
 
 import komikult from './projects/komikult.png';
 import leaderboard from './projects/leaderboard.png';
@@ -101,4 +103,6 @@ export {
   microverse,
   esgi,
   iutblagnac,
+  esilv,
+  sg,
 };
